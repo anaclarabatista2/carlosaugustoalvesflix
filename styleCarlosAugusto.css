@@ -1,0 +1,67 @@
+body {
+    color: #fff0fa;
+    background: #1a0024; /* roxo escuro aconchegante */
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px #ff82d9; /* rosa amoroso */
+    padding: 25px;
+    font-size: 36px;
+    color: #ffb3ec;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #ff57c6;
+}
+
+.chamada {
+    background: linear-gradient(135deg, #5d0a75, #ff57c6, #ffa8e8);
+    padding: 90px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 0 25px #ff57c6;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 45px;
+    color: #fff0fa;
+    text-shadow: 0 0 15px #ffb3ec;
+}
+
+p {
+    font-size: 22px;
+    color: #ffd6f8;
+}
+
+.categoria {
+    padding: 0 20px;
+    margin-top: 60px;
+}
+
+.categoria h2 {
+    color: #ff82d9;
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-shadow: 0 0 10px #ff57c6;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+}
+
+.categoria-videos img {
+    opacity: 0.6;
+    height: 210px;
+    border-radius: 12px;
+    transition: all 0.4s
